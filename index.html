@@ -9,7 +9,6 @@ type: "text/html"
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-img 1 payload 45093 partes 2
 <link rel="icon" type="image/jpeg" href="" data-imgsrc="logo" />
     <title>Valadares Guerras Advocacia | Direito Criminal, Família e Sucessões</title>
     <meta name="description" content="Valadares Guerras Advocacia Criminal: advogado criminalista no Rio de Janeiro. Tribunal do Júri, Habeas Corpus, audiência de custódia, execução penal. Família e sucessões. Ilha do Governador. Plantão 24h para prisões e flagrantes: (21) 99126-5892." />
@@ -202,6 +201,17 @@ img 1 payload 45093 partes 2
   .foot { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
   footer p { color: var(--muted); font-size: 13.5px; }
 
+  /* Vídeos */
+  .videos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .video-card { position: relative; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); cursor: pointer; aspect-ratio: 9/16; background: #000; }
+  .video-card img { width: 100%; height: 100%; object-fit: cover; opacity: .85; transition: transform .25s, opacity .2s; }
+  .video-card:hover img { transform: scale(1.04); opacity: 1; }
+  .video-card .play { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+  .video-card .play span { width: 54px; height: 54px; border-radius: 50%; background: rgba(201,162,75,.92); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0,0,0,.45); }
+  .video-card .play svg { width: 22px; height: 22px; fill: #0b0f17; margin-left: 3px; }
+  .video-card iframe { width: 100%; height: 100%; border: 0; position: absolute; inset: 0; }
+  @media (max-width: 900px) { .videos-grid { grid-template-columns: 1fr 1fr; } }
+
   /* WhatsApp flutuante */
   .whats {
     position: fixed; right: 22px; bottom: 22px; z-index: 60;
@@ -236,7 +246,6 @@ img 1 payload 45093 partes 2
   <div class="wrap nav">
     <a class="brand" href="#topo">
       <!-- Logo Valadares Guerras -->
-img 2 payload 45093 partes 2
       <img class="brand-img" src="" data-imgsrc="logo" alt="Valadares Guerras Advocacia Criminal" />
     </a>
     <nav>
@@ -244,6 +253,7 @@ img 2 payload 45093 partes 2
         <li><a href="#areas">Áreas de atuação</a></li>
         <li><a href="#sobre">Sobre</a></li>
         <li><a href="#processo">Como funciona</a></li>
+        <li><a href="#videos">Vídeos</a></li>
         <li><a href="#faq">Dúvidas</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
@@ -330,7 +340,6 @@ img 2 payload 45093 partes 2
         <div class="stat"><div class="num">24h</div><div class="lbl">plantão para urgências</div></div>
       </div>
     </div>
-img 3 payload 138801 partes 4
     <img class="sobre-img" src="" data-imgsrc="foto" alt="Dr. Valadares Guerras, advogado criminalista no Rio de Janeiro" />
   </div>
 </section>
@@ -361,21 +370,45 @@ img 3 payload 138801 partes 4
     </div>
     <div class="grid grid-3">
       <a class="post" href="https://instagram.com/dr.valadaresguerra" target="_blank" rel="noopener">
-img 4 payload 128661 partes 4
         <img src="" data-imgsrc="art1" alt="Acusações exigem defesa com estratégia" loading="lazy" />
       </a>
       <a class="post" href="https://instagram.com/dr.valadaresguerra" target="_blank" rel="noopener">
-img 5 payload 108521 partes 3
         <img src="" data-imgsrc="art2" alt="Áreas de atuação da Valadares Guerras Advocacia" loading="lazy" />
       </a>
       <a class="post" href="https://instagram.com/dr.valadaresguerra" target="_blank" rel="noopener">
-img 6 payload 282881 partes 8
         <img src="" data-imgsrc="art3" alt="Ser réu primário não impede, por si só, a prisão" loading="lazy" />
       </a>
       <a class="post" href="https://instagram.com/dr.valadaresguerra" target="_blank" rel="noopener">
-img 7 payload 84393 partes 3
         <img src="" data-imgsrc="art4" alt="Foi chamado para depor? Conheça seus direitos" loading="lazy" />
       </a>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section id="videos">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">YouTube</span>
+      <h2>Vídeos do escritório</h2>
+      <p>Orientações jurídicas rápidas e conteúdos práticos. Toque em um vídeo para assistir.</p>
+    </div>
+    <div class="videos-grid">
+      <div class="video-card" data-yt="3njdNMK2aDI"><img src="https://i.ytimg.com/vi/3njdNMK2aDI/hqdefault.jpg" alt="Vídeo 1" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="ZovkOkc79h0"><img src="https://i.ytimg.com/vi/ZovkOkc79h0/hqdefault.jpg" alt="Vídeo 2" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="U7THsPVteWQ"><img src="https://i.ytimg.com/vi/U7THsPVteWQ/hqdefault.jpg" alt="Vídeo 3" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="72znYo17e7o"><img src="https://i.ytimg.com/vi/72znYo17e7o/hqdefault.jpg" alt="Vídeo 4" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="JrWVAqramc8"><img src="https://i.ytimg.com/vi/JrWVAqramc8/hqdefault.jpg" alt="Vídeo 5" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="VTqzIm-28bU"><img src="https://i.ytimg.com/vi/VTqzIm-28bU/hqdefault.jpg" alt="Vídeo 6" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="HR3pl9GRXqI"><img src="https://i.ytimg.com/vi/HR3pl9GRXqI/hqdefault.jpg" alt="Vídeo 7" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="yjlYVo74F9M"><img src="https://i.ytimg.com/vi/yjlYVo74F9M/hqdefault.jpg" alt="Vídeo 8" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="m37Ziso6ZDo"><img src="https://i.ytimg.com/vi/m37Ziso6ZDo/hqdefault.jpg" alt="Vídeo 9" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="kiL6fjqfUq8"><img src="https://i.ytimg.com/vi/kiL6fjqfUq8/hqdefault.jpg" alt="Vídeo 10" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="NEiV4v15Mic"><img src="https://i.ytimg.com/vi/NEiV4v15Mic/hqdefault.jpg" alt="Vídeo 11" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="euBUbdR5azo"><img src="https://i.ytimg.com/vi/euBUbdR5azo/hqdefault.jpg" alt="Vídeo 12" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="jLJsqxuaVXc"><img src="https://i.ytimg.com/vi/jLJsqxuaVXc/hqdefault.jpg" alt="Vídeo 13" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="-REu0cTPLjk"><img src="https://i.ytimg.com/vi/-REu0cTPLjk/hqdefault.jpg" alt="Vídeo 14" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
+      <div class="video-card" data-yt="6VyRnJmT9ns"><img src="https://i.ytimg.com/vi/6VyRnJmT9ns/hqdefault.jpg" alt="Vídeo 15" loading="lazy" /><div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>
     </div>
   </div>
 </section>
@@ -470,6 +503,12 @@ img 7 payload 84393 partes 3
 </a>
 
 <script>
+document.querySelectorAll('.video-card').forEach(function (card) {
+  card.addEventListener('click', function () {
+    var id = card.getAttribute('data-yt');
+    card.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0" title="V\u00eddeo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  });
+});
 </script>
 
 <script src="img_logo.js"></script>
